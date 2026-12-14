@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-14T10:56:47.683Z",
+  "updatedAt": "2026-12-14T11:02:19.792Z",
   "problems": [
     {
       "frontendId": "303",
@@ -23,7 +23,7 @@
           "filename": "0303-range-sum-query-immutable.py",
           "path": "LeeHub-Neo-Test/0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
           "sha": "9cb3ebdfbebf34fd274edbc84d1fb7269dbaf998",
-          "lastSyncedAt": "2026-12-14T10:56:47.683Z"
+          "lastSyncedAt": "2026-12-14T11:02:19.792Z"
         }
       ]
     }
