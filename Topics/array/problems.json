@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T13:13:07.287Z",
+  "updatedAt": "2027-01-02T13:13:28.582Z",
   "problems": [
     {
       "frontendId": "14",
@@ -164,6 +164,26 @@
           "path": "0682-baseball-game/0682-baseball-game.py",
           "sha": "44d4798fc940e5eff018c6bb2773f28b969ddee5",
           "lastSyncedAt": "2027-01-02T13:12:02.579Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "0724-find-pivot-index/",
+      "readmePath": "0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0724-find-pivot-index.py",
+          "path": "0724-find-pivot-index/0724-find-pivot-index.py",
+          "sha": "04b4cf0c4883827cfa83770da65ca95560e3022d",
+          "lastSyncedAt": "2027-01-02T13:13:28.582Z"
         }
       ]
     }
