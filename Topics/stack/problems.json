@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2027-01-02T13:11:11.849Z",
+  "updatedAt": "2027-01-02T13:11:30.566Z",
   "problems": [
+    {
+      "frontendId": "155",
+      "title": "Min Stack",
+      "slug": "min-stack",
+      "problemName": "0155-min-stack",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/min-stack/",
+      "folderPath": "0155-min-stack/",
+      "readmePath": "0155-min-stack/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0155-min-stack.py",
+          "path": "0155-min-stack/0155-min-stack.py",
+          "sha": "4b93c32f6fb2268ed2298e2843747e98a3e0cf5a",
+          "lastSyncedAt": "2027-01-02T13:11:30.566Z"
+        }
+      ]
+    },
     {
       "frontendId": "496",
       "title": "Next Greater Element I",
