@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2027-01-02T13:10:27.425Z",
+  "problems": [
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "0303-range-sum-query-immutable/",
+      "readmePath": "0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0303-range-sum-query-immutable.py",
+          "path": "LeeHub-Neo-Test/0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
+          "sha": "9cb3ebdfbebf34fd274edbc84d1fb7269dbaf998",
+          "lastSyncedAt": "2027-01-02T13:10:27.425Z"
+        }
+      ]
+    }
+  ]
+}
