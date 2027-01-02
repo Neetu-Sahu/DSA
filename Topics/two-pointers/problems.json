@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-02T13:12:43.849Z",
+  "updatedAt": "2027-01-02T13:13:57.778Z",
   "problems": [
     {
       "frontendId": "75",
@@ -24,6 +24,26 @@
           "path": "0075-sort-colors/0075-sort-colors.py",
           "sha": "67e86cdef71a2e75d12476bb24a4efec2f2c8ad4",
           "lastSyncedAt": "2027-01-02T13:09:40.200Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "557",
+      "title": "Reverse Words in a String III",
+      "slug": "reverse-words-in-a-string-iii",
+      "problemName": "0557-reverse-words-in-a-string-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-words-in-a-string-iii/",
+      "folderPath": "0557-reverse-words-in-a-string-iii/",
+      "readmePath": "0557-reverse-words-in-a-string-iii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0557-reverse-words-in-a-string-iii.py",
+          "path": "0557-reverse-words-in-a-string-iii/0557-reverse-words-in-a-string-iii.py",
+          "sha": "4d25da4993071b93b0b51b4354e12b4c27a4940d",
+          "lastSyncedAt": "2027-01-02T13:13:57.778Z"
         }
       ]
     },
