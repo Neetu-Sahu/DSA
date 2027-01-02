@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T13:13:28.582Z",
+  "updatedAt": "2027-01-02T13:13:37.471Z",
   "problems": [
     {
       "frontendId": "14",
@@ -124,6 +124,26 @@
           "path": "LeeHub-Neo-Test/0303-range-sum-query-immutable/0303-range-sum-query-immutable.py",
           "sha": "9cb3ebdfbebf34fd274edbc84d1fb7269dbaf998",
           "lastSyncedAt": "2027-01-02T13:10:27.425Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "0485-max-consecutive-ones/",
+      "readmePath": "0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0485-max-consecutive-ones.py",
+          "path": "0485-max-consecutive-ones/0485-max-consecutive-ones.py",
+          "sha": "8c9cf6201bb2a79fd97444757a45e99d87f898f4",
+          "lastSyncedAt": "2027-01-02T13:13:37.471Z"
         }
       ]
     },
