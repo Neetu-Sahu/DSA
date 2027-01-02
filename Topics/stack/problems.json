@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2027-01-02T13:11:30.566Z",
+  "updatedAt": "2027-01-02T13:11:42.084Z",
   "problems": [
     {
       "frontendId": "155",
@@ -44,6 +44,26 @@
           "path": "0496-next-greater-element-i/0496-next-greater-element-i.py",
           "sha": "069b4dec1cd15466624d5b022e4eb02f291b6bbc",
           "lastSyncedAt": "2027-01-02T13:11:11.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1047",
+      "title": "Remove All Adjacent Duplicates In String",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "problemName": "1047-remove-all-adjacent-duplicates-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+      "folderPath": "1047-remove-all-adjacent-duplicates-in-string/",
+      "readmePath": "1047-remove-all-adjacent-duplicates-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1047-remove-all-adjacent-duplicates-in-string.py",
+          "path": "1047-remove-all-adjacent-duplicates-in-string/1047-remove-all-adjacent-duplicates-in-string.py",
+          "sha": "43af7afa904be556ec1f709b516f42f9029a4589",
+          "lastSyncedAt": "2027-01-02T13:11:42.084Z"
         }
       ]
     }
