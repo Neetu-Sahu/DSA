@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-02T13:12:02.579Z",
+  "updatedAt": "2027-01-02T13:12:57.295Z",
   "problems": [
     {
       "frontendId": "14",
@@ -64,6 +64,26 @@
           "path": "0229-majority-element-ii/0229-majority-element-ii.py",
           "sha": "da3c716c3733077fb2e2bccf971456bd79456b96",
           "lastSyncedAt": "2027-01-02T13:10:05.849Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "0238-product-of-array-except-self/",
+      "readmePath": "0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0238-product-of-array-except-self.py",
+          "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.py",
+          "sha": "34bc5b972c39dd21167b9f06279caa25cf96c819",
+          "lastSyncedAt": "2027-01-02T13:12:57.295Z"
         }
       ]
     },
